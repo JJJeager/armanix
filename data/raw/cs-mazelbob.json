@@ -1,15 +1,15 @@
 {
  "privacy_mode": "public",
- "winrate": 0.4333,
- "total_matches": 2540,
+ "winrate": 0.4,
+ "total_matches": 2542,
  "first_match_date": "2020-03-02T23:01:40.000Z",
  "name": "Mazelbob",
  "bans": [],
  "steam64_id": "76561198002469129",
  "id": "93cb11fe-07c6-44ed-8b35-da5b3ab9b710",
  "ranks": {
-  "leetify": 0.43,
-  "premier": 23846,
+  "leetify": -0.05,
+  "premier": 23196,
   "faceit": 10,
   "faceit_elo": 1866,
   "wingman": null,
@@ -90,38 +90,76 @@
   ]
  },
  "rating": {
-  "aim": 82.8944,
-  "positioning": 59.0954,
-  "utility": 56.3367,
-  "clutch": 0.0897,
-  "opening": -0.0125,
-  "ct_leetify": 0.0109,
-  "t_leetify": -0.0028
+  "aim": 83.6457,
+  "positioning": 55.9618,
+  "utility": 56.3217,
+  "clutch": 0.0883,
+  "opening": -0.0151,
+  "ct_leetify": 0.0042,
+  "t_leetify": -0.0056
  },
  "stats": {
-  "accuracy_enemy_spotted": 34.1393,
-  "accuracy_head": 25.775,
-  "counter_strafing_good_shots_ratio": 84.1923,
-  "ct_opening_aggression_success_rate": 58.6174,
-  "ct_opening_duel_success_percentage": 47.5472,
-  "flashbang_hit_foe_avg_duration": 2.7616,
-  "flashbang_hit_foe_per_flashbang": 0.5612,
-  "flashbang_hit_friend_per_flashbang": 0.2688,
-  "flashbang_leading_to_kill": 7.7723,
-  "flashbang_thrown": 10.7178,
-  "he_foes_damage_avg": 7.7426,
-  "he_friends_damage_avg": 0.7787,
-  "preaim": 8.8494,
-  "reaction_time_ms": 555.5116,
-  "spray_accuracy": 33.9199,
-  "t_opening_aggression_success_rate": 54.9615,
-  "t_opening_duel_success_percentage": 33.9713,
-  "traded_deaths_success_percentage": 56.9903,
-  "trade_kill_opportunities_per_round": 0.2295,
-  "trade_kills_success_percentage": 42.735,
-  "utility_on_death_avg": 344.0558
+  "accuracy_enemy_spotted": 33.7574,
+  "accuracy_head": 25.9969,
+  "counter_strafing_good_shots_ratio": 84.835,
+  "ct_opening_aggression_success_rate": 56.5565,
+  "ct_opening_duel_success_percentage": 46.9344,
+  "flashbang_hit_foe_avg_duration": 2.795,
+  "flashbang_hit_foe_per_flashbang": 0.5561,
+  "flashbang_hit_friend_per_flashbang": 0.2604,
+  "flashbang_leading_to_kill": 7.5259,
+  "flashbang_thrown": 10.7776,
+  "he_foes_damage_avg": 7.8018,
+  "he_friends_damage_avg": 0.8059,
+  "preaim": 8.7028,
+  "reaction_time_ms": 552.8804,
+  "spray_accuracy": 34.2341,
+  "t_opening_aggression_success_rate": 54.8315,
+  "t_opening_duel_success_percentage": 32.3182,
+  "traded_deaths_success_percentage": 56.3272,
+  "trade_kill_opportunities_per_round": 0.2239,
+  "trade_kills_success_percentage": 39.8222,
+  "utility_on_death_avg": 339.6457
  },
  "recent_matches": [
+  {
+   "id": "228aa6a4-b46a-4e1b-aad7-536fd95968f2",
+   "finished_at": "2026-11-30T01:03:58.000Z",
+   "data_source": "matchmaking",
+   "outcome": "loss",
+   "rank": 23196,
+   "rank_type": 11,
+   "map_name": "de_nuke",
+   "leetify_rating": -0.0837,
+   "score": [
+    6,
+    13
+   ],
+   "preaim": 9.87,
+   "reaction_time_ms": 531,
+   "accuracy_enemy_spotted": 26.83,
+   "accuracy_head": 17.86,
+   "spray_accuracy": 33.33
+  },
+  {
+   "id": "6252e21d-8dfc-4aef-af9d-760f73c21f75",
+   "finished_at": "2026-11-30T00:31:34.000Z",
+   "data_source": "matchmaking",
+   "outcome": "loss",
+   "rank": 23517,
+   "rank_type": 11,
+   "map_name": "de_mirage",
+   "leetify_rating": -0.08,
+   "score": [
+    7,
+    13
+   ],
+   "preaim": 3.06,
+   "reaction_time_ms": 617,
+   "accuracy_enemy_spotted": 22.22,
+   "accuracy_head": 35.29,
+   "spray_accuracy": 45.45
+  },
   {
    "id": "2c5718b0-392f-431f-8f37-77749d4490a9",
    "finished_at": "2026-11-25T18:28:31.000Z",
@@ -166,7 +204,6 @@
    "data_source": "faceit",
    "outcome": "loss",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_cache",
    "leetify_rating": -0.032,
    "score": [
@@ -261,7 +298,6 @@
    "data_source": "faceit",
    "outcome": "loss",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_cache",
    "leetify_rating": -0.0452,
    "score": [
@@ -831,7 +867,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_mirage",
    "leetify_rating": 0.0273,
    "score": [
@@ -964,7 +999,6 @@
    "data_source": "faceit",
    "outcome": "loss",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_dust2",
    "leetify_rating": 0.0066,
    "score": [
@@ -1059,7 +1093,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_dust2",
    "leetify_rating": -0.0055,
    "score": [
@@ -1078,7 +1111,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_mirage",
    "leetify_rating": 0.1048,
    "score": [
@@ -1230,7 +1262,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_nuke",
    "leetify_rating": 0.0501,
    "score": [
@@ -1249,7 +1280,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_nuke",
    "leetify_rating": 0.0517,
    "score": [
@@ -1268,7 +1298,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_cache",
    "leetify_rating": 0.026,
    "score": [
@@ -1325,7 +1354,6 @@
    "data_source": "faceit",
    "outcome": "loss",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_nuke",
    "leetify_rating": 0.0506,
    "score": [
@@ -1344,7 +1372,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_dust2",
    "leetify_rating": 0.0332,
    "score": [
@@ -1363,7 +1390,6 @@
    "data_source": "faceit",
    "outcome": "loss",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_mirage",
    "leetify_rating": -0.0189,
    "score": [
@@ -1382,7 +1408,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_mirage",
    "leetify_rating": -0.0004,
    "score": [
@@ -1401,7 +1426,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_inferno",
    "leetify_rating": -0.0212,
    "score": [
@@ -1420,7 +1444,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_nuke",
    "leetify_rating": 0.0094,
    "score": [
@@ -1439,7 +1462,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_dust2",
    "leetify_rating": 0.0003,
    "score": [
@@ -1477,7 +1499,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_mirage",
    "leetify_rating": 0.0509,
    "score": [
@@ -1496,7 +1517,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_inferno",
    "leetify_rating": 0.0331,
    "score": [
@@ -1515,7 +1535,6 @@
    "data_source": "faceit",
    "outcome": "loss",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_dust2",
    "leetify_rating": -0.0109,
    "score": [
@@ -1534,7 +1553,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_inferno",
    "leetify_rating": 0.0295,
    "score": [
@@ -1572,7 +1590,6 @@
    "data_source": "faceit",
    "outcome": "win",
    "rank": 10,
-   "rank_type": null,
    "map_name": "de_dust2",
    "leetify_rating": 0.0092,
    "score": [
@@ -1983,50 +2000,12 @@
    "accuracy_enemy_spotted": 35.67,
    "accuracy_head": 23.19,
    "spray_accuracy": 38.46
-  },
-  {
-   "id": "35875ad5-f221-4df8-a92f-21f33d9e9c75",
-   "finished_at": "2026-09-26T16:41:20.000Z",
-   "data_source": "matchmaking",
-   "outcome": "loss",
-   "rank": 23751,
-   "rank_type": 11,
-   "map_name": "de_inferno",
-   "leetify_rating": 0.0061,
-   "score": [
-    3,
-    13
-   ],
-   "preaim": 9.19,
-   "reaction_time_ms": 445,
-   "accuracy_enemy_spotted": 29.71,
-   "accuracy_head": 21.74,
-   "spray_accuracy": 25.37
-  },
-  {
-   "id": "4a792ae9-6d68-4825-a10e-66c0d3fd594f",
-   "finished_at": "2026-09-24T19:11:47.000Z",
-   "data_source": "matchmaking",
-   "outcome": "win",
-   "rank": 24306,
-   "rank_type": 11,
-   "map_name": "de_nuke",
-   "leetify_rating": 0.0637,
-   "score": [
-    13,
-    6
-   ],
-   "preaim": 10.4,
-   "reaction_time_ms": 445,
-   "accuracy_enemy_spotted": 33.33,
-   "accuracy_head": 39.53,
-   "spray_accuracy": 32.35
   }
  ],
  "recent_teammates": [
   {
    "steam64_id": "76561198089042448",
-   "recent_matches_count": 34
+   "recent_matches_count": 33
   },
   {
    "steam64_id": "76561198081776591",
@@ -2034,11 +2013,11 @@
   },
   {
    "steam64_id": "76561198097655934",
-   "recent_matches_count": 26
+   "recent_matches_count": 25
   },
   {
    "steam64_id": "76561198100179839",
-   "recent_matches_count": 33
+   "recent_matches_count": 32
   },
   {
    "steam64_id": "76561198811687263",
