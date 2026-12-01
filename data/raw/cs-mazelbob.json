@@ -1,15 +1,15 @@
 {
  "privacy_mode": "public",
  "winrate": 0.4,
- "total_matches": 2542,
+ "total_matches": 2543,
  "first_match_date": "2020-03-02T23:01:40.000Z",
  "name": "Mazelbob",
  "bans": [],
  "steam64_id": "76561198002469129",
  "id": "93cb11fe-07c6-44ed-8b35-da5b3ab9b710",
  "ranks": {
-  "leetify": -0.05,
-  "premier": 23196,
+  "leetify": 0.21,
+  "premier": 23545,
   "faceit": 10,
   "faceit_elo": 1866,
   "wingman": null,
@@ -90,38 +90,57 @@
   ]
  },
  "rating": {
-  "aim": 83.6457,
-  "positioning": 55.9618,
-  "utility": 56.3217,
-  "clutch": 0.0883,
-  "opening": -0.0151,
+  "aim": 82.8944,
+  "positioning": 53.9828,
+  "utility": 56.5117,
+  "clutch": 0.0918,
+  "opening": -0.0142,
   "ct_leetify": 0.0042,
-  "t_leetify": -0.0056
+  "t_leetify": -0.0002
  },
  "stats": {
-  "accuracy_enemy_spotted": 33.7574,
-  "accuracy_head": 25.9969,
-  "counter_strafing_good_shots_ratio": 84.835,
-  "ct_opening_aggression_success_rate": 56.5565,
-  "ct_opening_duel_success_percentage": 46.9344,
-  "flashbang_hit_foe_avg_duration": 2.795,
-  "flashbang_hit_foe_per_flashbang": 0.5561,
-  "flashbang_hit_friend_per_flashbang": 0.2604,
-  "flashbang_leading_to_kill": 7.5259,
-  "flashbang_thrown": 10.7776,
-  "he_foes_damage_avg": 7.8018,
-  "he_friends_damage_avg": 0.8059,
-  "preaim": 8.7028,
-  "reaction_time_ms": 552.8804,
-  "spray_accuracy": 34.2341,
-  "t_opening_aggression_success_rate": 54.8315,
-  "t_opening_duel_success_percentage": 32.3182,
-  "traded_deaths_success_percentage": 56.3272,
-  "trade_kill_opportunities_per_round": 0.2239,
-  "trade_kills_success_percentage": 39.8222,
-  "utility_on_death_avg": 339.6457
+  "accuracy_enemy_spotted": 33.4418,
+  "accuracy_head": 25.7668,
+  "counter_strafing_good_shots_ratio": 84.7803,
+  "ct_opening_aggression_success_rate": 55.4866,
+  "ct_opening_duel_success_percentage": 46.5021,
+  "flashbang_hit_foe_avg_duration": 2.8309,
+  "flashbang_hit_foe_per_flashbang": 0.5675,
+  "flashbang_hit_friend_per_flashbang": 0.2546,
+  "flashbang_leading_to_kill": 7.5841,
+  "flashbang_thrown": 10.4297,
+  "he_foes_damage_avg": 7.7529,
+  "he_friends_damage_avg": 0.8132,
+  "preaim": 8.4819,
+  "reaction_time_ms": 554.7929,
+  "spray_accuracy": 33.5475,
+  "t_opening_aggression_success_rate": 54.4825,
+  "t_opening_duel_success_percentage": 33.6499,
+  "traded_deaths_success_percentage": 53.7949,
+  "trade_kill_opportunities_per_round": 0.221,
+  "trade_kills_success_percentage": 37.6569,
+  "utility_on_death_avg": 354.6785
  },
  "recent_matches": [
+  {
+   "id": "e74c8c32-3c4c-4921-bec6-58537ed26dbd",
+   "finished_at": "2026-11-30T20:14:39.000Z",
+   "data_source": "matchmaking",
+   "outcome": "win",
+   "rank": 23545,
+   "rank_type": 11,
+   "map_name": "de_inferno",
+   "leetify_rating": 0.0995,
+   "score": [
+    13,
+    6
+   ],
+   "preaim": 6.47,
+   "reaction_time_ms": 531,
+   "accuracy_enemy_spotted": 32.21,
+   "accuracy_head": 17.86,
+   "spray_accuracy": 30.77
+  },
   {
    "id": "228aa6a4-b46a-4e1b-aad7-536fd95968f2",
    "finished_at": "2026-11-30T01:03:58.000Z",
@@ -2002,43 +2021,24 @@
    "accuracy_enemy_spotted": 38.58,
    "accuracy_head": 15.56,
    "spray_accuracy": 33.78
-  },
-  {
-   "id": "3cd42082-e09f-4b0a-943f-355adafc6ff4",
-   "finished_at": "2026-09-26T17:12:20.000Z",
-   "data_source": "matchmaking",
-   "outcome": "win",
-   "rank": 24088,
-   "rank_type": 11,
-   "map_name": "de_nuke",
-   "leetify_rating": 0.044,
-   "score": [
-    13,
-    11
-   ],
-   "preaim": 11.64,
-   "reaction_time_ms": 422,
-   "accuracy_enemy_spotted": 35.67,
-   "accuracy_head": 23.19,
-   "spray_accuracy": 38.46
   }
  ],
  "recent_teammates": [
   {
-   "steam64_id": "76561198089042448",
-   "recent_matches_count": 33
-  },
-  {
    "steam64_id": "76561198081776591",
-   "recent_matches_count": 39
+   "recent_matches_count": 40
   },
   {
    "steam64_id": "76561198097655934",
-   "recent_matches_count": 25
+   "recent_matches_count": 26
+  },
+  {
+   "steam64_id": "76561198089042448",
+   "recent_matches_count": 32
   },
   {
    "steam64_id": "76561198100179839",
-   "recent_matches_count": 32
+   "recent_matches_count": 31
   },
   {
    "steam64_id": "76561198811687263",
