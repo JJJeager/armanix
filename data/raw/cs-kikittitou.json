@@ -1,7 +1,7 @@
 {
  "privacy_mode": "public",
  "winrate": 0.4828,
- "total_matches": 2328,
+ "total_matches": 2330,
  "first_match_date": "2020-03-12T17:49:38.000Z",
  "name": "Марц",
  "bans": [],
@@ -12,7 +12,7 @@
   "premier": 24297,
   "faceit": 9,
   "faceit_elo": 1685,
-  "wingman": 15,
+  "wingman": 16,
   "renown": null,
   "competitive": [
    {
@@ -138,6 +138,44 @@
   "utility_on_death_avg": 369.0096
  },
  "recent_matches": [
+  {
+   "id": "ce2f495e-666f-4825-90c8-8128fc069362",
+   "finished_at": "2026-12-01T20:21:12.000Z",
+   "data_source": "matchmaking_wingman",
+   "outcome": "win",
+   "rank": 16,
+   "rank_type": 7,
+   "map_name": "de_cbble",
+   "leetify_rating": 0.042,
+   "score": [
+    9,
+    7
+   ],
+   "preaim": 13.91,
+   "reaction_time_ms": 773,
+   "accuracy_enemy_spotted": 32.86,
+   "accuracy_head": 28,
+   "spray_accuracy": 26.09
+  },
+  {
+   "id": "bc9da954-877b-4092-9fc0-9607a35ab9a1",
+   "finished_at": "2026-12-01T17:31:10.000Z",
+   "data_source": "matchmaking_wingman",
+   "outcome": "tie",
+   "rank": 16,
+   "rank_type": 7,
+   "map_name": "de_inferno",
+   "leetify_rating": 0.0546,
+   "score": [
+    8,
+    8
+   ],
+   "preaim": 9.36,
+   "reaction_time_ms": 719,
+   "accuracy_enemy_spotted": 38.46,
+   "accuracy_head": 26.83,
+   "spray_accuracy": 36.36
+  },
   {
    "id": "cda33b50-f1fe-4b0b-856e-107c96e8d1a9",
    "finished_at": "2026-11-25T20:42:32.000Z",
@@ -1976,48 +2014,12 @@
    "accuracy_enemy_spotted": 38.33,
    "accuracy_head": 22.73,
    "spray_accuracy": 16.67
-  },
-  {
-   "id": "53cfebcf-9d1a-43b2-8a5b-46c6bc42a773",
-   "finished_at": "2026-08-25T21:36:38.000Z",
-   "data_source": "faceit",
-   "outcome": "loss",
-   "rank": 10,
-   "map_name": "de_dust2",
-   "leetify_rating": 0.1294,
-   "score": [
-    8,
-    13
-   ],
-   "preaim": 6.76,
-   "reaction_time_ms": 578,
-   "accuracy_enemy_spotted": 43.44,
-   "accuracy_head": 27.45,
-   "spray_accuracy": 43.75
-  },
-  {
-   "id": "abc272bf-d32e-41e7-bf0e-050efa1b5cea",
-   "finished_at": "2026-08-25T20:58:05.000Z",
-   "data_source": "faceit",
-   "outcome": "win",
-   "rank": 9,
-   "map_name": "de_vertigo",
-   "leetify_rating": 0.1462,
-   "score": [
-    13,
-    2
-   ],
-   "preaim": 10.84,
-   "reaction_time_ms": 641,
-   "accuracy_enemy_spotted": 34.38,
-   "accuracy_head": 30.95,
-   "spray_accuracy": 35.71
   }
  ],
  "recent_teammates": [
   {
    "steam64_id": "76561198081776591",
-   "recent_matches_count": 59
+   "recent_matches_count": 57
   },
   {
    "steam64_id": "76561198097655934",
@@ -2025,15 +2027,15 @@
   },
   {
    "steam64_id": "76561198811687263",
-   "recent_matches_count": 40
+   "recent_matches_count": 38
   },
   {
    "steam64_id": "76561198002469129",
-   "recent_matches_count": 65
+   "recent_matches_count": 63
   },
   {
    "steam64_id": "76561198142568665",
-   "recent_matches_count": 26
+   "recent_matches_count": 24
   },
   {
    "steam64_id": "76561198089042448",
