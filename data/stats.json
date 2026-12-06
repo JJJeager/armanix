@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-06T14:57:00.449Z",
+ "updatedAt": "2026-12-06T23:46:46.755Z",
  "status": {
   "riot": "ok",
   "riotMaj": 14,
-  "at": "2026-12-06T14:57:00.449Z"
+  "at": "2026-12-06T23:46:46.755Z"
  },
  "ddragon": "16.23.1",
  "players": [
@@ -12,7 +12,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Allo%20Central-SoS",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 3607,
       "solo": {
@@ -94,18 +94,18 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Biyul%20Seupain-FRA",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 7289,
       "solo": {
        "tier": "GOLD",
-       "div": "IV",
-       "lp": 40,
-       "rank": "Or IV (40 LP)",
-       "wr": 50,
-       "kda": "2.70",
+       "div": "III",
+       "lp": 1,
+       "rank": "Or III (1 LP)",
+       "wr": 63,
+       "kda": "2.84",
        "n": 20,
-       "score": 1240
+       "score": 1301
       },
       "flex": {
        "tier": "GOLD",
@@ -121,7 +121,7 @@
        {
         "id": "Aphelios",
         "name": "Aphelios",
-        "n": 11
+        "n": 10
        },
        {
         "id": "Yunara",
@@ -129,15 +129,15 @@
         "n": 7
        },
        {
-        "id": "Mel",
-        "name": "Mel",
+        "id": "MissFortune",
+        "name": "Miss Fortune",
         "n": 3
        }
       ],
-      "form": "LWLLWWWWLL",
-      "streak": -1,
-      "week": 1,
-      "last": 1796247069978
+      "form": "WWLWLLWWWW",
+      "streak": 2,
+      "week": 3,
+      "last": 1796581643423
      }
     },
     "rl": {
@@ -176,7 +176,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/LucasLePlot-EUW",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 6498,
       "solo": {
@@ -258,7 +258,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Bords%20De%20Vienne-1312",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -340,7 +340,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Glorbo%20Florbo-KEK",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 3890,
       "solo": {
@@ -403,7 +403,8 @@
       "cls": "All",
       "kills": 9997
      },
-     "updated": "2026-12-06T14:57:00.449Z"
+     "updated": "2026-12-06T14:57:00.449Z",
+     "error": "HTTP 500 sur https://api.gametools.network/bf6/stats/"
     }
    }
   },
@@ -412,7 +413,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Kikittitou-6667",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 3865,
       "solo": {
@@ -460,20 +461,20 @@
     },
     "cs": {
      "f": [
-      "Premier 25118",
+      "Premier 25509",
       "55 %",
-      "25.9 %",
-      "2333"
+      "26.2 %",
+      "2334"
      ],
      "link": "https://leetify.com/@kikittitou",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
-      "premier": 25118,
+      "premier": 25509,
       "wr": 55,
-      "hs": 25.9,
-      "matches": 2333,
-      "form": "WWWWTWLLWL",
-      "streak": 4,
+      "hs": 26.2,
+      "matches": 2334,
+      "form": "WWWWWTWLLW",
+      "streak": 5,
       "faceit": {
        "lvl": 9,
        "elo": 1685,
@@ -481,10 +482,10 @@
        "wr": 48
       },
       "util": {
-       "r": 60,
-       "flash": 0.6092,
-       "he": 11.526,
-       "fk": 3.1633
+       "r": 59,
+       "flash": 0.6045,
+       "he": 11.8302,
+       "fk": 3.0201
       },
       "best": 26420
      }
@@ -505,7 +506,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Emmanuel%20Micron-1312",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 3369,
       "solo": {
@@ -521,23 +522,23 @@
       "flex": {
        "tier": "SILVER",
        "div": "IV",
-       "lp": 21,
-       "rank": "Argent IV (21 LP)",
+       "lp": 59,
+       "rank": "Argent IV (59 LP)",
        "wr": 53,
-       "kda": "2.57",
+       "kda": "2.71",
        "n": 20,
-       "score": 821
+       "score": 859
       },
       "champs": [
        {
         "id": "Kaisa",
         "name": "Kai'Sa",
-        "n": 33
+        "n": 32
        },
        {
         "id": "Caitlyn",
         "name": "Caitlyn",
-        "n": 4
+        "n": 5
        },
        {
         "id": "Thresh",
@@ -545,10 +546,10 @@
         "n": 2
        }
       ],
-      "form": "WLWWLLWWWL",
-      "streak": 1,
-      "week": 8,
-      "last": 1796420159994
+      "form": "WWWWLWWLLW",
+      "streak": 4,
+      "week": 11,
+      "last": 1796595787574
      }
     },
     "rl": {
@@ -567,7 +568,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Mazelbob-0420",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 5371,
       "solo": {
@@ -611,7 +612,7 @@
       "2545"
      ],
      "link": "https://leetify.com/app/profile/76561198002469129",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "premier": 23914,
       "wr": 40,
@@ -650,18 +651,18 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/FrozhY-EUW",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 774,
       "solo": {
        "tier": "GOLD",
        "div": "III",
-       "lp": 6,
-       "rank": "Or III (6 LP)",
+       "lp": 44,
+       "rank": "Or III (44 LP)",
        "wr": 50,
-       "kda": "2.17",
+       "kda": "2.22",
        "n": 20,
-       "score": 1306
+       "score": 1344
       },
       "flex": {
        "tier": "SILVER",
@@ -690,28 +691,28 @@
         "n": 3
        }
       ],
-      "form": "WLWWLWLWLW",
-      "streak": 1,
-      "week": 4,
-      "last": 1796517870488
+      "form": "WWWLWWLWLW",
+      "streak": 3,
+      "week": 6,
+      "last": 1796581643423
      }
     },
     "cs": {
      "f": [
-      "Premier 23824",
+      "Premier 24185",
       "59 %",
-      "11.1 %",
-      "1324"
+      "11 %",
+      "1325"
      ],
      "link": "https://leetify.com/app/profile/76561198097655934",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
-      "premier": 23824,
+      "premier": 24185,
       "wr": 59,
-      "hs": 11.1,
-      "matches": 1324,
-      "form": "WWWWWLLWLW",
-      "streak": 5,
+      "hs": 11,
+      "matches": 1325,
+      "form": "WWWWWWLLWL",
+      "streak": 6,
       "faceit": {
        "lvl": 7,
        "elo": 1339,
@@ -720,9 +721,9 @@
       },
       "util": {
        "r": 67,
-       "flash": 0.6495,
-       "he": 13.1455,
-       "fk": 5.2738
+       "flash": 0.6676,
+       "he": 13.1885,
+       "fk": 5.2402
       },
       "best": 24622
      }
@@ -743,7 +744,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/L%C3%A9cheur2culotte-ARMX",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -786,20 +787,20 @@
     },
     "cs": {
      "f": [
-      "Premier 23414",
-      "55 %",
-      "20.9 %",
-      "1372"
+      "Premier 23786",
+      "59 %",
+      "20.6 %",
+      "1373"
      ],
      "link": "https://leetify.com/@valkai",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
-      "premier": 23414,
-      "wr": 55,
-      "hs": 20.9,
-      "matches": 1372,
-      "form": "LWWWLLWWLL",
-      "streak": -1,
+      "premier": 23786,
+      "wr": 59,
+      "hs": 20.6,
+      "matches": 1373,
+      "form": "WLWWWLLWWL",
+      "streak": 1,
       "faceit": {
        "lvl": 9,
        "elo": 1491,
@@ -808,11 +809,11 @@
       },
       "util": {
        "r": 50,
-       "flash": 0.6458,
-       "he": 9.6349,
-       "fk": 3.9256
+       "flash": 0.6156,
+       "he": 8.973,
+       "fk": 3.859
       },
-      "best": 23414
+      "best": 23786
      }
     }
    }
@@ -822,7 +823,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/4FPS-FREU",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 3367,
       "solo": {
@@ -876,7 +877,7 @@
       "1195"
      ],
      "link": "https://leetify.com/app/profile/76561198142568665",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "premier": 23203,
       "wr": 62,
@@ -915,7 +916,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Smorvix-666HL",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 661,
       "solo": {
@@ -931,34 +932,34 @@
       "flex": {
        "tier": "SILVER",
        "div": "III",
-       "lp": 10,
-       "rank": "Argent III (10 LP)",
-       "wr": 50,
-       "kda": "3.36",
+       "lp": 50,
+       "rank": "Argent III (50 LP)",
+       "wr": 51,
+       "kda": "3.34",
        "n": 20,
-       "score": 910
+       "score": 950
       },
       "champs": [
        {
         "id": "Thresh",
         "name": "Thresh",
-        "n": 15
+        "n": 13
+       },
+       {
+        "id": "Janna",
+        "name": "Janna",
+        "n": 4
        },
        {
         "id": "Zyra",
         "name": "Zyra",
         "n": 4
-       },
-       {
-        "id": "Shen",
-        "name": "Shen",
-        "n": 4
        }
       ],
-      "form": "LLWWLWWLLL",
-      "streak": -2,
-      "week": 4,
-      "last": 1796400980263
+      "form": "WWWLLWWLWW",
+      "streak": 3,
+      "week": 7,
+      "last": 1796595787574
      }
     }
    }
@@ -968,7 +969,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Piesang-EUW",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 7249,
       "solo": {
@@ -987,8 +988,8 @@
        "lp": 96,
        "rank": "Bronze IV (96 LP)",
        "wr": 40,
-       "kda": "2.09",
-       "n": 11,
+       "kda": "2.51",
+       "n": 10,
        "score": 496
       },
       "champs": [
@@ -1021,7 +1022,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/JibaxLaMenax-EUW",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
       "icon": 7144,
       "solo": {
@@ -1037,12 +1038,12 @@
       "flex": {
        "tier": "PLATINUM",
        "div": "II",
-       "lp": 51,
-       "rank": "Platine II (51 LP)",
-       "wr": 42,
-       "kda": "1.75",
+       "lp": 69,
+       "rank": "Platine II (69 LP)",
+       "wr": 43,
+       "kda": "1.87",
        "n": 20,
-       "score": 1851
+       "score": 1869
       },
       "champs": [
        {
@@ -1061,10 +1062,10 @@
         "n": 3
        }
       ],
-      "form": "LLWLWLLLWL",
-      "streak": -2,
-      "week": 14,
-      "last": 1796338482934
+      "form": "WLLWLWLLLW",
+      "streak": 1,
+      "week": 15,
+      "last": 1796595787574
      }
     }
    }
@@ -1074,31 +1075,31 @@
    "games": {
     "cs": {
      "f": [
-      "Premier 23191",
+      "Premier 23563",
       "50 %",
-      "22.6 %",
-      "1874"
+      "22.9 %",
+      "1875"
      ],
      "link": "https://leetify.com/app/profile/76561198081776591",
-     "updated": "2026-12-06T14:57:00.449Z",
+     "updated": "2026-12-06T23:46:46.755Z",
      "d": {
-      "premier": 23191,
+      "premier": 23563,
       "wr": 50,
-      "hs": 22.6,
-      "matches": 1874,
-      "form": "WWLWLWWLWW",
-      "streak": 2,
+      "hs": 22.9,
+      "matches": 1875,
+      "form": "WWWLWLWWLW",
+      "streak": 3,
       "faceit": {
        "lvl": 9,
        "elo": 1565,
-       "n": 40,
-       "wr": 70
+       "n": 39,
+       "wr": 72
       },
       "util": {
-       "r": 67,
-       "flash": 0.5747,
-       "he": 14.533,
-       "fk": 10.9224
+       "r": 69,
+       "flash": 0.5897,
+       "he": 15.0829,
+       "fk": 11.7836
       },
       "best": 24239
      }
