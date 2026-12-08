@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-08T06:01:34.721Z",
+ "updatedAt": "2026-12-08T22:52:48.724Z",
  "status": {
   "riot": "ok",
   "riotMaj": 14,
-  "at": "2026-12-08T06:01:34.721Z"
+  "at": "2026-12-08T22:52:48.724Z"
  },
- "ddragon": "16.23.1",
+ "ddragon": "16.24.1",
  "players": [
   {
    "name": "JJJeager",
    "games": {
     "lol": {
      "link": "https://dpm.lol/Allo%20Central-SoS",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 3607,
       "solo": {
@@ -94,7 +94,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Biyul%20Seupain-FRA",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -176,7 +176,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/LucasLePlot-EUW",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 6498,
       "solo": {
@@ -258,7 +258,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Bords%20De%20Vienne-1312",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -340,7 +340,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Glorbo%20Florbo-KEK",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 3890,
       "solo": {
@@ -413,7 +413,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Kikittitou-6667",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 3865,
       "solo": {
@@ -488,7 +488,8 @@
        "fk": 3.0201
       },
       "best": 26420
-     }
+     },
+     "error": "HTTP 401 sur https://api-public.cs-prod.leetify.com/v3/profile"
     },
     "rl": {
      "f": [
@@ -506,7 +507,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Emmanuel%20Micron-1312",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 3369,
       "solo": {
@@ -568,7 +569,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Mazelbob-0420",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 5371,
       "solo": {
@@ -633,7 +634,8 @@
        "fk": 8.4623
       },
       "best": 26219
-     }
+     },
+     "error": "HTTP 401 sur https://api-public.cs-prod.leetify.com/v3/profile"
     },
     "rl": {
      "f": [
@@ -651,7 +653,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/FrozhY-EUW",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 774,
       "solo": {
@@ -726,7 +728,8 @@
        "fk": 5.2402
       },
       "best": 24622
-     }
+     },
+     "error": "HTTP 401 sur https://api-public.cs-prod.leetify.com/v3/profile"
     },
     "rl": {
      "f": [
@@ -744,7 +747,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/L%C3%A9cheur2culotte-ARMX",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -814,7 +817,8 @@
        "fk": 3.859
       },
       "best": 23786
-     }
+     },
+     "error": "HTTP 401 sur https://api-public.cs-prod.leetify.com/v3/profile"
     }
    }
   },
@@ -823,7 +827,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/4FPS-FREU",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 3367,
       "solo": {
@@ -898,7 +902,8 @@
        "fk": 4.1973
       },
       "best": 23203
-     }
+     },
+     "error": "HTTP 401 sur https://api-public.cs-prod.leetify.com/v3/profile"
     },
     "rl": {
      "f": [
@@ -916,7 +921,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Smorvix-666HL",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 661,
       "solo": {
@@ -969,7 +974,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Piesang-EUW",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 7249,
       "solo": {
@@ -1022,18 +1027,18 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/JibaxLaMenax-EUW",
-     "updated": "2026-12-08T06:01:34.721Z",
+     "updated": "2026-12-08T22:52:48.724Z",
      "d": {
       "icon": 7144,
       "solo": {
        "tier": "GOLD",
        "div": "I",
-       "lp": 25,
-       "rank": "Or I (25 LP)",
+       "lp": 35,
+       "rank": "Or I (35 LP)",
        "wr": 29,
-       "kda": "1.66",
+       "kda": "1.78",
        "n": 20,
-       "score": 1525
+       "score": 1535
       },
       "flex": {
        "tier": "PLATINUM",
@@ -1062,10 +1067,10 @@
         "n": 3
        }
       ],
-      "form": "WWWWLLWLWL",
-      "streak": 4,
-      "week": 18,
-      "last": 1796685924207
+      "form": "LWLWWWWLLW",
+      "streak": -1,
+      "week": 17,
+      "last": 1796768457362
      }
     }
    }
@@ -1102,7 +1107,8 @@
        "fk": 11.7836
       },
       "best": 24239
-     }
+     },
+     "error": "HTTP 401 sur https://api-public.cs-prod.leetify.com/v3/profile"
     }
    }
   }
