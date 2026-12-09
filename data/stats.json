@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-08T22:52:48.724Z",
+ "updatedAt": "2026-12-09T08:48:56.005Z",
  "status": {
   "riot": "ok",
   "riotMaj": 14,
-  "at": "2026-12-08T22:52:48.724Z"
+  "at": "2026-12-09T08:48:56.005Z"
  },
  "ddragon": "16.24.1",
  "players": [
@@ -12,7 +12,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Allo%20Central-SoS",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 3607,
       "solo": {
@@ -70,22 +70,21 @@
     "bf": {
      "f": [
       "—",
-      "3.06",
+      "3.07",
       "58 %",
       "All"
      ],
      "link": "https://tracker.gg/bf6/profile/1007206584675/overview",
      "d": {
       "lvl": null,
-      "kd": 3.06,
+      "kd": 3.07,
       "kpm": 1.22,
       "wr": 58,
-      "matches": 286,
+      "matches": 293,
       "cls": "All",
-      "kills": 8949
+      "kills": 9132
      },
-     "updated": "2026-12-05T14:57:44.779Z",
-     "error": "HTTP 500 sur https://api.gametools.network/bf6/stats/"
+     "updated": "2026-12-09T08:48:56.005Z"
     }
    }
   },
@@ -94,7 +93,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Biyul%20Seupain-FRA",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -176,7 +175,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/LucasLePlot-EUW",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 6498,
       "solo": {
@@ -191,13 +190,13 @@
       },
       "flex": {
        "tier": "PLATINUM",
-       "div": "I",
-       "lp": 33,
-       "rank": "Platine I (33 LP)",
+       "div": "II",
+       "lp": 97,
+       "rank": "Platine II (97 LP)",
        "wr": 53,
-       "kda": "3.06",
+       "kda": "2.89",
        "n": 20,
-       "score": 1933
+       "score": 1897
       },
       "champs": [
        {
@@ -206,20 +205,20 @@
         "n": 9
        },
        {
-        "id": "Zac",
-        "name": "Zac",
-        "n": 6
-       },
-       {
         "id": "Braum",
         "name": "Braum",
         "n": 5
+       },
+       {
+        "id": "Zac",
+        "name": "Zac",
+        "n": 5
        }
       ],
-      "form": "LWWLWWLLWL",
-      "streak": -1,
-      "week": 7,
-      "last": 1796677028124
+      "form": "LLLWWLWWLL",
+      "streak": -3,
+      "week": 9,
+      "last": 1796772351462
      }
     },
     "rl": {
@@ -244,12 +243,11 @@
       "kd": 1.41,
       "kpm": 0.84,
       "wr": 52,
-      "matches": 95,
+      "matches": 99,
       "cls": "All",
-      "kills": 1817
+      "kills": 1900
      },
-     "updated": "2026-12-05T14:57:44.779Z",
-     "error": "HTTP 500 sur https://api.gametools.network/bf6/stats/"
+     "updated": "2026-12-09T08:48:56.005Z"
     }
    }
   },
@@ -258,7 +256,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Bords%20De%20Vienne-1312",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -274,18 +272,18 @@
       "flex": {
        "tier": "GOLD",
        "div": "II",
-       "lp": 90,
-       "rank": "Or II (90 LP)",
-       "wr": 51,
-       "kda": "2.19",
+       "lp": 46,
+       "rank": "Or II (46 LP)",
+       "wr": 50,
+       "kda": "2.02",
        "n": 20,
-       "score": 1490
+       "score": 1446
       },
       "champs": [
        {
         "id": "Qiyana",
         "name": "Qiyana",
-        "n": 14
+        "n": 12
        },
        {
         "id": "Sylas",
@@ -298,10 +296,10 @@
         "n": 4
        }
       ],
-      "form": "LWWLLWWLWW",
-      "streak": -1,
-      "week": 2,
-      "last": 1796677028124
+      "form": "LLLWWLLWWL",
+      "streak": -3,
+      "week": 4,
+      "last": 1796772351462
      }
     },
     "rl": {
@@ -340,7 +338,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Glorbo%20Florbo-KEK",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 3890,
       "solo": {
@@ -356,34 +354,34 @@
       "flex": {
        "tier": "SILVER",
        "div": "I",
-       "lp": 53,
-       "rank": "Argent I (53 LP)",
-       "wr": 50,
-       "kda": "2.26",
+       "lp": 10,
+       "rank": "Argent I (10 LP)",
+       "wr": 49,
+       "kda": "2.32",
        "n": 20,
-       "score": 1153
+       "score": 1110
       },
       "champs": [
        {
         "id": "Syndra",
         "name": "Syndra",
-        "n": 22
-       },
-       {
-        "id": "Zed",
-        "name": "Zed",
-        "n": 4
+        "n": 24
        },
        {
         "id": "Nocturne",
         "name": "Nocturne",
         "n": 3
+       },
+       {
+        "id": "Khazix",
+        "name": "Kha'Zix",
+        "n": 2
        }
       ],
-      "form": "WLLWWLWLWL",
-      "streak": 1,
-      "week": 2,
-      "last": 1796420159994
+      "form": "LLWLLWWLWL",
+      "streak": -2,
+      "week": 4,
+      "last": 1796772351462
      }
     },
     "bf": {
@@ -399,12 +397,11 @@
       "kd": 1.55,
       "kpm": 0.84,
       "wr": 54,
-      "matches": 452,
+      "matches": 458,
       "cls": "All",
-      "kills": 9997
+      "kills": 10136
      },
-     "updated": "2026-12-06T14:57:00.449Z",
-     "error": "HTTP 500 sur https://api.gametools.network/bf6/stats/"
+     "updated": "2026-12-09T08:48:56.005Z"
     }
    }
   },
@@ -413,7 +410,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Kikittitou-6667",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 3865,
       "solo": {
@@ -507,7 +504,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Emmanuel%20Micron-1312",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 3369,
       "solo": {
@@ -569,7 +566,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Mazelbob-0420",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 5371,
       "solo": {
@@ -653,7 +650,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/FrozhY-EUW",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 774,
       "solo": {
@@ -747,7 +744,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/L%C3%A9cheur2culotte-ARMX",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -827,7 +824,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/4FPS-FREU",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 3367,
       "solo": {
@@ -921,7 +918,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Smorvix-666HL",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 661,
       "solo": {
@@ -974,7 +971,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Piesang-EUW",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 7249,
       "solo": {
@@ -1027,7 +1024,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/JibaxLaMenax-EUW",
-     "updated": "2026-12-08T22:52:48.724Z",
+     "updated": "2026-12-09T08:48:56.005Z",
      "d": {
       "icon": 7144,
       "solo": {
@@ -1043,12 +1040,12 @@
       "flex": {
        "tier": "PLATINUM",
        "div": "II",
-       "lp": 87,
-       "rank": "Platine II (87 LP)",
-       "wr": 44,
-       "kda": "1.84",
+       "lp": 44,
+       "rank": "Platine II (44 LP)",
+       "wr": 42,
+       "kda": "1.98",
        "n": 20,
-       "score": 1887
+       "score": 1844
       },
       "champs": [
        {
@@ -1057,20 +1054,20 @@
         "n": 4
        },
        {
-        "id": "Vladimir",
-        "name": "Vladimir",
+        "id": "Singed",
+        "name": "Singed",
         "n": 4
        },
        {
-        "id": "Singed",
-        "name": "Singed",
-        "n": 3
+        "id": "DrMundo",
+        "name": "Dr. Mundo",
+        "n": 4
        }
       ],
-      "form": "LWLWWWWLLW",
-      "streak": -1,
+      "form": "LLLWLWWWWL",
+      "streak": -3,
       "week": 17,
-      "last": 1796768457362
+      "last": 1796772351462
      }
     }
    }
