@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-10T02:00:45.918Z",
+ "updatedAt": "2026-12-10T21:41:58.192Z",
  "status": {
   "riot": "ok",
   "riotMaj": 14,
-  "at": "2026-12-10T02:00:45.918Z"
+  "at": "2026-12-10T21:41:58.192Z"
  },
  "ddragon": "16.24.1",
  "players": [
@@ -12,7 +12,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Allo%20Central-SoS",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 3607,
       "solo": {
@@ -94,7 +94,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Biyul%20Seupain-FRA",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -176,7 +176,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/LucasLePlot-EUW",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 6498,
       "solo": {
@@ -258,7 +258,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Bords%20De%20Vienne-1312",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -340,7 +340,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Glorbo%20Florbo-KEK",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 3890,
       "solo": {
@@ -413,7 +413,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Kikittitou-6667",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 3865,
       "solo": {
@@ -507,7 +507,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Emmanuel%20Micron-1312",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 3369,
       "solo": {
@@ -549,7 +549,7 @@
       ],
       "form": "LWWLWLWWWW",
       "streak": -1,
-      "week": 18,
+      "week": 16,
       "last": 1796849989379
      }
     },
@@ -569,7 +569,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Mazelbob-0420",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 5371,
       "solo": {
@@ -653,18 +653,18 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/FrozhY-EUW",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 774,
       "solo": {
        "tier": "GOLD",
        "div": "III",
-       "lp": 44,
-       "rank": "Or III (44 LP)",
+       "lp": 63,
+       "rank": "Or III (63 LP)",
        "wr": 50,
-       "kda": "2.22",
+       "kda": "2.21",
        "n": 20,
-       "score": 1344
+       "score": 1363
       },
       "flex": {
        "tier": "SILVER",
@@ -678,6 +678,11 @@
       },
       "champs": [
        {
+        "id": "Brand",
+        "name": "Brand",
+        "n": 4
+       },
+       {
         "id": "Quinn",
         "name": "Quinn",
         "n": 4
@@ -686,17 +691,12 @@
         "id": "Malphite",
         "name": "Malphite",
         "n": 4
-       },
-       {
-        "id": "Brand",
-        "name": "Brand",
-        "n": 3
        }
       ],
-      "form": "WWWLWWLWLW",
-      "streak": 3,
-      "week": 6,
-      "last": 1796581643423
+      "form": "WWWWLWWLWL",
+      "streak": 4,
+      "week": 7,
+      "last": 1796933831518
      }
     },
     "cs": {
@@ -747,7 +747,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/L%C3%A9cheur2culotte-ARMX",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -827,7 +827,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/4FPS-FREU",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 3367,
       "solo": {
@@ -921,7 +921,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Smorvix-666HL",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 661,
       "solo": {
@@ -963,7 +963,7 @@
       ],
       "form": "LWLWWWWLLW",
       "streak": -1,
-      "week": 11,
+      "week": 9,
       "last": 1796677028124
      }
     }
@@ -974,7 +974,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Piesang-EUW",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 7249,
       "solo": {
@@ -1027,7 +1027,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/JibaxLaMenax-EUW",
-     "updated": "2026-12-10T02:00:45.918Z",
+     "updated": "2026-12-10T21:41:58.192Z",
      "d": {
       "icon": 7144,
       "solo": {
