@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-20T16:35:04.111Z",
+ "updatedAt": "2026-12-20T20:57:15.790Z",
  "status": {
   "riot": "ok",
   "riotMaj": 14,
-  "at": "2026-12-20T16:35:04.111Z"
+  "at": "2026-12-20T20:57:15.790Z"
  },
  "ddragon": "16.24.1",
  "players": [
@@ -12,7 +12,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Allo%20Central-SoS",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 3607,
       "solo": {
@@ -94,7 +94,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Biyul%20Seupain-FRA",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -176,7 +176,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/LucasLePlot-EUW",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 6498,
       "solo": {
@@ -258,7 +258,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Bords%20De%20Vienne-1312",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 588,
       "solo": {
@@ -340,7 +340,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Glorbo%20Florbo-KEK",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 3890,
       "solo": {
@@ -413,7 +413,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Kikittitou-6667",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 3865,
       "solo": {
@@ -507,18 +507,18 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Emmanuel%20Micron-1312",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 3369,
       "solo": {
        "tier": "GOLD",
        "div": "III",
-       "lp": 54,
-       "rank": "Or III (54 LP)",
-       "wr": 51,
-       "kda": "2.24",
+       "lp": 16,
+       "rank": "Or III (16 LP)",
+       "wr": 50,
+       "kda": "2.13",
        "n": 20,
-       "score": 1354
+       "score": 1316
       },
       "flex": {
        "tier": "SILVER",
@@ -547,10 +547,10 @@
         "n": 1
        }
       ],
-      "form": "WWLWLWWWWW",
-      "streak": 2,
-      "week": 6,
-      "last": 1797781290630
+      "form": "LLWWLWLWWW",
+      "streak": -2,
+      "week": 8,
+      "last": 1797798719762
      }
     },
     "rl": {
@@ -569,7 +569,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Mazelbob-0420",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 5371,
       "solo": {
@@ -653,7 +653,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/FrozhY-EUW",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 774,
       "solo": {
@@ -747,7 +747,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/L%C3%A9cheur2culotte-ARMX",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -827,7 +827,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/4FPS-FREU",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 3367,
       "solo": {
@@ -921,7 +921,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Smorvix-666HL",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 661,
       "solo": {
@@ -974,7 +974,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Piesang-EUW",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 7249,
       "solo": {
@@ -1027,7 +1027,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/JibaxLaMenax-EUW",
-     "updated": "2026-12-20T16:35:04.111Z",
+     "updated": "2026-12-20T20:57:15.790Z",
      "d": {
       "icon": 7144,
       "solo": {
