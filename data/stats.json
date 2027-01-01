@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-01T14:15:58.658Z",
+ "updatedAt": "2027-01-01T23:03:11.026Z",
  "status": {
   "riot": "ok",
   "riotMaj": 14,
-  "at": "2027-01-01T14:15:58.658Z"
+  "at": "2027-01-01T23:03:11.026Z"
  },
  "ddragon": "16.24.1",
  "players": [
@@ -12,7 +12,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Allo%20Central-SoS",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 3607,
       "solo": {
@@ -94,7 +94,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Biyul%20Seupain-FRA",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -176,7 +176,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/LucasLePlot-EUW",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 6498,
       "solo": {
@@ -258,7 +258,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Bords%20De%20Vienne-1312",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 588,
       "solo": {
@@ -340,7 +340,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Glorbo%20Florbo-KEK",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 3890,
       "solo": {
@@ -356,12 +356,12 @@
       "flex": {
        "tier": "SILVER",
        "div": "I",
-       "lp": 24,
-       "rank": "Argent I (24 LP)",
+       "lp": 43,
+       "rank": "Argent I (43 LP)",
        "wr": 50,
-       "kda": "2.53",
+       "kda": "2.66",
        "n": 20,
-       "score": 1124
+       "score": 1143
       },
       "champs": [
        {
@@ -380,10 +380,10 @@
         "n": 2
        }
       ],
-      "form": "WLWLLWLLWW",
-      "streak": 1,
-      "week": 1,
-      "last": 1798665388798
+      "form": "WWLWLLWLLW",
+      "streak": 2,
+      "week": 2,
+      "last": 1798839720989
      }
     },
     "bf": {
@@ -413,7 +413,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Kikittitou-6667",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 3865,
       "solo": {
@@ -429,18 +429,18 @@
       "flex": {
        "tier": "GOLD",
        "div": "IV",
-       "lp": 62,
-       "rank": "Or IV (62 LP)",
+       "lp": 82,
+       "rank": "Or IV (82 LP)",
        "wr": 49,
-       "kda": "2.88",
+       "kda": "2.92",
        "n": 20,
-       "score": 1262
+       "score": 1282
       },
       "champs": [
        {
         "id": "Sejuani",
         "name": "Sejuani",
-        "n": 18
+        "n": 19
        },
        {
         "id": "Thresh",
@@ -453,10 +453,10 @@
         "n": 4
        }
       ],
-      "form": "WLLWLWLWWW",
-      "streak": 1,
-      "week": 0,
-      "last": 1797962548263
+      "form": "WWLLWLWLWW",
+      "streak": 2,
+      "week": 1,
+      "last": 1798839720989
      }
     },
     "cs": {
@@ -507,34 +507,34 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Emmanuel%20Micron-1312",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 3369,
       "solo": {
        "tier": "GOLD",
        "div": "IV",
-       "lp": 76,
-       "rank": "Or IV (76 LP)",
-       "wr": 50,
-       "kda": "2.55",
+       "lp": 34,
+       "rank": "Or IV (34 LP)",
+       "wr": 49,
+       "kda": "2.41",
        "n": 20,
-       "score": 1276
+       "score": 1234
       },
       "flex": {
        "tier": "SILVER",
-       "div": "IV",
-       "lp": 77,
-       "rank": "Argent IV (77 LP)",
-       "wr": 53,
-       "kda": "2.78",
+       "div": "III",
+       "lp": 17,
+       "rank": "Argent III (17 LP)",
+       "wr": 54,
+       "kda": "3.02",
        "n": 20,
-       "score": 877
+       "score": 917
       },
       "champs": [
        {
         "id": "Kaisa",
         "name": "Kai'Sa",
-        "n": 33
+        "n": 31
        },
        {
         "id": "Caitlyn",
@@ -542,15 +542,15 @@
         "n": 6
        },
        {
-        "id": "Ashe",
-        "name": "Ashe",
-        "n": 1
+        "id": "Draven",
+        "name": "Draven",
+        "n": 2
        }
       ],
-      "form": "WWLWLWLLWW",
+      "form": "WWLWLLWWLW",
       "streak": 2,
-      "week": 12,
-      "last": 1798667739381
+      "week": 18,
+      "last": 1798839720989
      }
     },
     "rl": {
@@ -569,7 +569,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Mazelbob-0420",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 5371,
       "solo": {
@@ -653,28 +653,28 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/FrozhY-EUW",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 774,
       "solo": {
        "tier": "GOLD",
        "div": "III",
-       "lp": 64,
-       "rank": "Or III (64 LP)",
+       "lp": 18,
+       "rank": "Or III (18 LP)",
        "wr": 50,
-       "kda": "2.08",
+       "kda": "1.95",
        "n": 20,
-       "score": 1364
+       "score": 1318
       },
       "flex": {
        "tier": "SILVER",
        "div": "I",
-       "lp": 44,
-       "rank": "Argent I (44 LP)",
-       "wr": 53,
-       "kda": "1.95",
+       "lp": 84,
+       "rank": "Argent I (84 LP)",
+       "wr": 54,
+       "kda": "2.06",
        "n": 20,
-       "score": 1144
+       "score": 1184
       },
       "champs": [
        {
@@ -685,18 +685,18 @@
        {
         "id": "Malphite",
         "name": "Malphite",
-        "n": 3
+        "n": 4
        },
        {
-        "id": "Lillia",
-        "name": "Lillia",
+        "id": "Teemo",
+        "name": "Teemo",
         "n": 3
        }
       ],
-      "form": "LLLWLLWWLL",
-      "streak": -3,
-      "week": 9,
-      "last": 1798809056565
+      "form": "WWLWLWLLLL",
+      "streak": 2,
+      "week": 17,
+      "last": 1798839720989
      }
     },
     "cs": {
@@ -747,7 +747,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/L%C3%A9cheur2culotte-ARMX",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 7289,
       "solo": {
@@ -827,7 +827,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/4FPS-FREU",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 3367,
       "solo": {
@@ -921,7 +921,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Smorvix-666HL",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 661,
       "solo": {
@@ -937,12 +937,12 @@
       "flex": {
        "tier": "SILVER",
        "div": "III",
-       "lp": 30,
-       "rank": "Argent III (30 LP)",
-       "wr": 51,
-       "kda": "2.75",
+       "lp": 70,
+       "rank": "Argent III (70 LP)",
+       "wr": 52,
+       "kda": "2.92",
        "n": 20,
-       "score": 930
+       "score": 970
       },
       "champs": [
        {
@@ -961,10 +961,10 @@
         "n": 4
        }
       ],
-      "form": "WLLLWLWWWW",
-      "streak": 1,
-      "week": 0,
-      "last": 1797962548263
+      "form": "WWWLLLWLWW",
+      "streak": 3,
+      "week": 2,
+      "last": 1798839720989
      }
     }
    }
@@ -974,7 +974,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/Piesang-EUW",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 7249,
       "solo": {
@@ -1027,7 +1027,7 @@
    "games": {
     "lol": {
      "link": "https://dpm.lol/JibaxLaMenax-EUW",
-     "updated": "2027-01-01T14:15:58.658Z",
+     "updated": "2027-01-01T23:03:11.026Z",
      "d": {
       "icon": 7144,
       "solo": {
